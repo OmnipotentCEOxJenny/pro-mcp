@@ -4,6 +4,12 @@ Pro MCP helps your AI assistant use small programs that run on your own computer
 
 ![Pro MCP logo](assets/logo.png)
 
+## Demo
+
+![Pro MCP local terminal demo](demos/pro-mcp.gif)
+
+Local terminal demo recorded Dec 2026; not tested inside the Grok app. Every command in it was really run in this repo on a Linux computer.
+
 ## Project status: done, pending, uncertain
 **Done**
 - 2026-10-22: v1.0.0 built and pushed to GitHub. Local tests only: manifest valid JSON, skill and rule front matter valid (`tests/check_frontmatter.py`), and `tests/test_sentiment_server.py` started the example mood checker, listed its tool and got a real result through the official MCP Python client on this computer.
